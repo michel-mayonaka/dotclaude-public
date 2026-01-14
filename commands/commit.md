@@ -1,6 +1,6 @@
-# /dot-commit
+# /commit
 
-dotclaudeリポジトリ専用のコミットコマンド。
+dotclaudeリポジトリ専用のコミットコマンド（例外的に `dot-` prefixなし）。
 整合性チェックを行い、コミット＋pushまでを実行する。
 
 ## 手順
@@ -28,7 +28,7 @@ git diff
 | agents | `dot-<name>.md` |
 
 **チェック方法:**
-- `commands/` 配下: `dot-` prefixがあるか
+- `commands/` 配下: `dot-` prefixがあるか（`commit.md` は例外）
 - `skills/` 配下: ディレクトリ名が `dot-` で始まり、`SKILL.md` が存在するか
 - `agents/` 配下: `dot-` prefixがあるか
 
@@ -95,5 +95,5 @@ git push origin <current-branch>
 
 ## 注意事項
 
-- 整合性チェックでNGがあった場合は、修正後に再度 `/dot-commit` を実行
+- 整合性チェックでNGがあった場合は、修正後に再度 `/commit` を実行
 - pushに失敗した場合はエラー内容を報告し、ユーザーに対応を確認

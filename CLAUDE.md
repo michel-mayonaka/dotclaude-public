@@ -17,9 +17,15 @@ Claude Code用のcommands、skills、agentsを管理するリポジトリ。
 
 `~/.claude/` 配下にシンボリックリンクを作成する。
 
+## コミットルール
+
+このリポジトリでコミットする際は必ず `/commit` を使用すること。
+整合性チェック＋pushまでを自動で行う。
+
 ## 命名規則
 
 すべてのファイルには `dot-` prefixを付ける。
+※ `commands/commit.md` はこのリポジトリ専用のため例外。
 
 - commands: `dot-<name>.md` → 呼び出し: `/dot-<name>`
 - skills: `dot-<name>/SKILL.md` → 呼び出し: `/dot-<name>`
