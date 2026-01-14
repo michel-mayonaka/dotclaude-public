@@ -22,6 +22,7 @@ allowed-tools:
 | コマンド | 説明 |
 |----------|------|
 | `/dot-research explore <topic>` | トピックの概要調査 |
+| `/dot-research deep-dive <topic>` | トピックの詳細調査（深掘り） |
 | `/dot-research compare <A> vs <B>` | 技術比較 |
 | `/dot-research docs <url/library>` | ドキュメント分析 |
 | `/dot-research debug <issue>` | トラブルシュート支援 |
@@ -35,6 +36,7 @@ allowed-tools:
 ## サブコマンド詳細
 
 - [explore.md](./explore.md) - トピック概要調査の詳細手順
+- [deep-dive.md](./deep-dive.md) - トピック詳細調査の詳細手順
 - [compare.md](./compare.md) - 技術比較の詳細手順
 - [docs.md](./docs.md) - ドキュメント分析の詳細手順
 - [debug.md](./debug.md) - トラブルシュート支援の詳細手順
