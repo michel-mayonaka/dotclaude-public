@@ -1,8 +1,14 @@
-# スキル作成コマンド
+---
+name: dot-create-skill
+description: Claude Code用のスキルファイルを対話的に作成する。ユーザーが新しいスキルを作りたいとき、スキルの作成方法を知りたいときに使用。
+user-invocable: true
+---
 
-Claude Code グローバル設定用のスキルファイル（`~/.claude/skills/dot-<name>.md`）を対話的に作成します。
+# スキル作成スキル
 
-**重要: このコマンドはHaikuモデルでも正確に実行できる詳細なスキルを生成します。**
+Claude Code グローバル設定用のスキルファイル（`~/.claude/skills/dot-<name>/SKILL.md`）を対話的に作成します。
+
+**重要: このスキルはHaikuモデルでも正確に実行できる詳細なスキルを生成します。**
 
 ## 進め方
 
@@ -12,7 +18,7 @@ Claude Code グローバル設定用のスキルファイル（`~/.claude/skills
 
 #### 1.1 スキル名
 ユーザーに以下を質問：
-- スキルの名前（ファイル名として使用、`dot-` prefixは自動付与）
+- スキルの名前（ディレクトリ名として使用、`dot-` prefixは自動付与）
 - 例: `test-runner`, `code-review`, `doc-update` → `dot-test-runner`, `dot-code-review`, `dot-doc-update`
 - kebab-case形式を推奨
 
@@ -54,8 +60,9 @@ Claude Code グローバル設定用のスキルファイル（`~/.claude/skills
 
 ```markdown
 ---
-name: <スキル名>
-description: <1行の説明>
+name: dot-<name>
+description: <1行の説明。Claudeが自動判断で使用するトリガーとなる>
+user-invocable: true
 ---
 
 # <スキル名の日本語タイトル>
@@ -103,14 +110,14 @@ description: <1行の説明>
 
 #### 3.1 ディレクトリ確認
 ```bash
-mkdir -p ~/.claude/skills
+mkdir -p ~/.claude/skills/dot-<name>
 ```
 
 #### 3.2 既存ファイル確認
-保存先に同名ファイルが存在する場合、ユーザーに上書き確認を行う。
+保存先に同名ディレクトリ/ファイルが存在する場合、ユーザーに上書き確認を行う。
 
 #### 3.3 ファイル保存
-`~/.claude/skills/dot-<name>.md` にファイルを保存する。
+`~/.claude/skills/dot-<name>/SKILL.md` にファイルを保存する。
 
 #### 3.4 完了報告
 以下の形式で報告：
@@ -118,7 +125,8 @@ mkdir -p ~/.claude/skills
 ```
 ## スキル作成完了
 
-- **ファイル**: ~/.claude/skills/dot-<name>.md
+- **ディレクトリ**: ~/.claude/skills/dot-<name>/
+- **ファイル**: ~/.claude/skills/dot-<name>/SKILL.md
 - **スキル名**: dot-<name>
 - **呼び出し**: /dot-<name>
 - **説明**: <description>
@@ -130,7 +138,8 @@ mkdir -p ~/.claude/skills
 
 ## 注意事項
 
-- ディレクトリ `~/.claude/skills/` が存在しない場合は自動作成する
-- ファイル名には `dot-` prefixを自動付与（.md拡張子も自動付与）
-- 既存ファイルの上書きは必ず確認を取る
+- ディレクトリ `~/.claude/skills/dot-<name>/` が存在しない場合は自動作成する
+- ディレクトリ名には `dot-` prefixを自動付与
+- 既存ディレクトリの上書きは必ず確認を取る
 - フロントマター（`---`で囲まれた部分）は必ず含める
+- `user-invocable: true` を設定して `/dot-<name>` での呼び出しを有効にする
