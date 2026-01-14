@@ -1,5 +1,5 @@
 ---
-name: dot-research
+name: research
 description: 技術調査を支援する。ライブラリ比較、公式ドキュメント分析、トラブルシュート支援など。「〜について調べて」「〜を比較して」などで使用。
 user-invocable: true
 allowed-tools:

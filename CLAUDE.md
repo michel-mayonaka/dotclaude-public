@@ -24,16 +24,27 @@ Claude Code用のcommands、skills、agentsを管理するリポジトリ。
 
 ## 命名規則
 
-すべてのファイルには `dot-` prefixを付ける。
+### `dot-` prefix の意味
+
+- `dot-` prefix: **グローバルスキル**（`~/.claude/skills/` に配置、全リポジトリで使用可能）
+- prefix なし: **リポジトリ固有スキル**（`.claude/skills/` に配置、該当リポジトリのみで使用）
+
 ※ `commands/commit.md` はこのリポジトリ専用のため例外。
 
-- commands: `dot-<name>.md` → 呼び出し: `/dot-<name>`
-- skills: `dot-<name>/SKILL.md` → 呼び出し: `/dot-<name>`
-- agents: `dot-<name>.md`
+### 構造
 
-例:
-- `commands/dot-create-skill.md` → `/dot-create-skill`
-- `skills/dot-review/SKILL.md` → `/dot-review`
+- commands: `<name>.md` または `dot-<name>.md` → 呼び出し: `/<name>` または `/dot-<name>`
+- skills: `<name>/SKILL.md` または `dot-<name>/SKILL.md` → 呼び出し: `/<name>` または `/dot-<name>`
+- agents: `<name>.md` または `dot-<name>.md`
+
+### 例
+
+グローバルスキル（`~/.claude/skills/` に配置）:
+- `skills/dot-issue/SKILL.md` → `/dot-issue`
+- `skills/dot-create-skill/SKILL.md` → `/dot-create-skill`
+
+リポジトリ固有スキル（`.claude/skills/` に配置）:
+- `skills/research/SKILL.md` → `/research`
 
 ## Commands / Skills / Agents の使い分け
 
