@@ -11,6 +11,7 @@ allowed-tools:
   - Edit
   - Write
   - TodoWrite
+  - Task
 ---
 
 # Issue管理スキル
@@ -28,8 +29,19 @@ issueの作成から作業実行・完了までを管理する。
 ## ワークフロー
 
 ```
-気づき → /dot-issue create → /dot-issue run #123 → コミット（Closes #123）
+気づき → /dot-issue create → /dot-issue run #123 → PR作成 → マージ → Issue自動クローズ
 ```
+
+### run の詳細フロー
+
+```
+Issue確認 → プランニング → worktree作成 → Taskツールで実装 → コミット → PR作成 → worktree削除
+```
+
+- **worktree**: `/tmp/<repo>-<branch>` に作成し、メインの作業を中断せずに並行作業
+- **ブランチ**: ラベルから自動判定（enhancement→feat/, bug→fix/, etc.）
+- **実装**: Taskツールでworktree内の作業を委譲
+- **PR作成後**: worktreeを自動削除
 
 ## サブコマンド詳細
 

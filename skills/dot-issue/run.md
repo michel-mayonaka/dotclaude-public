@@ -1,6 +1,6 @@
 # サブコマンド: run
 
-指定されたissueの作業を実行し、コミット時にクローズする。
+指定されたissueの作業をworktreeで実行し、PR作成まで行う。
 
 ## 引数
 
@@ -11,7 +11,7 @@
 ### Step 1: Issue内容確認
 
 ```bash
-gh issue view <number> --json number,title,body,url
+gh issue view <number> --json number,title,body,labels,url
 ```
 
 ### Step 2: 対話的プランニング（AskUserQuestion必須）
@@ -35,36 +35,99 @@ gh issue view <number> --json number,title,body,url
 - 具体的な作業ステップをリスト化
 - 各ステップの完了条件を明確に
 
-### Step 4: 作業実行
+### Step 4: Worktree作成
 
-issueの内容に基づいて作業を実行する。
+#### 4.1 ブランチ名の決定
 
-- 必要に応じてコード変更
-- 問題があればユーザーに相談
+issueのラベルからブランチタイプを判定：
 
-### Step 5: コミット
+| ラベル | ブランチプレフィックス |
+|--------|------------------------|
+| `enhancement` | `feat/` |
+| `bug` | `fix/` |
+| `improvement` | `improve/` |
+| `documentation` | `docs/` |
+| `refactor` | `refactor/` |
+| ラベルなし | `issue/` |
 
-作業完了後、コミットメッセージに `Closes #<number>` を含める：
+ブランチ名: `<prefix>issue-<number>`（例: `feat/issue-123`）
+
+#### 4.2 Worktree作成コマンド
 
 ```bash
-git add <変更ファイル>
-git commit -m "<変更内容の説明>
+# リポジトリ名取得
+REPO_NAME=$(basename $(git rev-parse --show-toplevel))
+BRANCH_NAME="<prefix>issue-<number>"
+WORKTREE_PATH="/tmp/${REPO_NAME}-${BRANCH_NAME}"
 
-Closes #<number>"
+# worktree作成（新しいブランチも同時に作成）
+git worktree add -b "$BRANCH_NAME" "$WORKTREE_PATH"
 ```
 
-**重要:** `Closes #<number>` をコミットメッセージに含めることで、マージ時にissueが自動クローズされる。
+### Step 5: 作業実行（Taskツール使用）
 
-### Step 6: 完了報告
+**Taskツール**を使って、worktree内で実装作業を行う：
+
+```
+Task tool の使い方:
+- subagent_type: "general-purpose"
+- prompt に worktree パスと作業内容を明確に指定
+- 例: "以下のworktreeで作業してください: /tmp/repo-feat/issue-123
+
+       作業内容:
+       1. xxx を実装
+       2. yyy を修正
+
+       完了したらコミットしてください（メッセージに Closes #123 を含める）"
+```
+
+**重要:**
+- Taskツールに渡すプロンプトにworktreeパスを必ず含める
+- コミットメッセージには `Closes #<number>` を含めるよう指示する
+
+### Step 6: PR作成
+
+```bash
+cd "$WORKTREE_PATH"
+
+# リモートにプッシュ
+git push -u origin "$BRANCH_NAME"
+
+# PR作成（Closes文言はコミットメッセージに含まれているのでbodyには不要）
+gh pr create \
+  --title "<issueのタイトルを参考に>" \
+  --body "## 概要
+
+<変更内容の説明>
+
+## 関連Issue
+
+- #<number>
+"
+```
+
+### Step 7: Worktree削除
+
+PR作成後、worktreeを自動削除：
+
+```bash
+# 元のディレクトリに戻る
+cd <元のリポジトリパス>
+
+# worktree削除
+git worktree remove "$WORKTREE_PATH"
+```
+
+### Step 8: 完了報告
 
 ```
 ## 作業完了
 
 - **Issue**: <issue URL>
-- **コミット**: <commit hash>
+- **PR**: <PR URL>
+- **ブランチ**: <branch name>
 
-コミットメッセージに `Closes #<number>` を含めました。
-PRマージ時にissueが自動クローズされます。
+PRがマージされるとissue #<number> が自動クローズされます。
 ```
 
 ## 完了条件
@@ -72,5 +135,8 @@ PRマージ時にissueが自動クローズされます。
 - [ ] issue内容を確認した
 - [ ] AskUserQuestion で対話的にプランニングした
 - [ ] TodoWrite で実装計画を作成した
-- [ ] 作業を実行した
+- [ ] worktreeを作成した
+- [ ] Taskツールで実装作業を行った
 - [ ] `Closes #<number>` を含むコミットを作成した
+- [ ] PRを作成した
+- [ ] worktreeを削除した
