@@ -8,13 +8,19 @@
 
 ## 手順（MUST実行）
 
-### Step 1: Issue内容確認
+### Step 1: baseブランチの最新化
+
+```bash
+git pull origin $(git symbolic-ref --short HEAD)
+```
+
+### Step 2: Issue内容確認
 
 ```bash
 gh issue view <number> --json number,title,body,labels,url
 ```
 
-### Step 2: 対話的プランニング（AskUserQuestion必須）
+### Step 3: 対話的プランニング（AskUserQuestion必須）
 
 **AskUserQuestion ツールを使って**、以下を対話的に確認する：
 
@@ -29,15 +35,15 @@ gh issue view <number> --json number,title,body,labels,url
 - 「関連する〇〇も一緒に修正しますか？」
 ```
 
-### Step 3: 実装計画の作成
+### Step 4: 実装計画の作成
 
 プランニング結果を元に **TodoWrite** で実装計画を作成：
 - 具体的な作業ステップをリスト化
 - 各ステップの完了条件を明確に
 
-### Step 4: Worktree作成
+### Step 5: Worktree作成
 
-#### 4.1 ブランチ名の決定
+#### 5.1 ブランチ名の決定
 
 issueのラベルからブランチタイプを判定：
 
@@ -52,7 +58,7 @@ issueのラベルからブランチタイプを判定：
 
 ブランチ名: `<prefix>issue-<number>`（例: `feat/issue-123`）
 
-#### 4.2 Worktree作成コマンド
+#### 5.2 Worktree作成コマンド
 
 ```bash
 # リポジトリ名取得
@@ -64,7 +70,7 @@ WORKTREE_PATH="/tmp/${REPO_NAME}-${BRANCH_NAME}"
 git worktree add -b "$BRANCH_NAME" "$WORKTREE_PATH"
 ```
 
-### Step 5: 作業実行（Taskツール使用）
+### Step 6: 作業実行（Taskツール使用）
 
 **Taskツール**を使って、worktree内で実装作業を行う：
 
@@ -85,7 +91,7 @@ Task tool の使い方:
 - Taskツールに渡すプロンプトにworktreeパスを必ず含める
 - コミットメッセージには `Closes #<number>` を含めるよう指示する
 
-### Step 6: PR作成
+### Step 7: PR作成
 
 ```bash
 cd "$WORKTREE_PATH"
@@ -106,7 +112,7 @@ gh pr create \
 "
 ```
 
-### Step 7: Worktree削除
+### Step 8: Worktree削除
 
 PR作成後、worktreeを自動削除：
 
@@ -118,7 +124,7 @@ cd <元のリポジトリパス>
 git worktree remove "$WORKTREE_PATH"
 ```
 
-### Step 8: 完了報告
+### Step 9: 完了報告
 
 ```
 ## 作業完了
@@ -132,6 +138,7 @@ PRがマージされるとissue #<number> が自動クローズされます。
 
 ## 完了条件
 
+- [ ] baseブランチを最新化した
 - [ ] issue内容を確認した
 - [ ] AskUserQuestion で対話的にプランニングした
 - [ ] TodoWrite で実装計画を作成した
