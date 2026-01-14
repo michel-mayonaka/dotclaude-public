@@ -40,6 +40,13 @@
 収集した情報を以下の構造でまとめる：
 
 ```markdown
+---
+prompt: "<ユーザーが指定した元のプロンプト>"
+date: <YYYY-MM-DD HH:MM形式の現在日時>
+skill: dot-research/explore
+skill_hash: <git log -1 --format=%h -- skills/dot-research/explore.md の出力>
+---
+
 # <Topic> 調査レポート
 
 ## 概要

@@ -60,6 +60,13 @@
 以下の構造でまとめる：
 
 ```markdown
+---
+prompt: "<ユーザーが指定した元のプロンプト>"
+date: <YYYY-MM-DD HH:MM形式の現在日時>
+skill: dot-research/debug
+skill_hash: <git log -1 --format=%h -- skills/dot-research/debug.md の出力>
+---
+
 # <Issue> デバッグレポート
 
 ## 問題の概要

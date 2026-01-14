@@ -50,6 +50,13 @@
 以下の構造でまとめる：
 
 ```markdown
+---
+prompt: "<ユーザーが指定した元のプロンプト>"
+date: <YYYY-MM-DD HH:MM形式の現在日時>
+skill: dot-research/compare
+skill_hash: <git log -1 --format=%h -- skills/dot-research/compare.md の出力>
+---
+
 # <A> vs <B> 比較
 
 ## 概要

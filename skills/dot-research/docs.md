@@ -45,6 +45,13 @@
 以下の構造でまとめる：
 
 ```markdown
+---
+prompt: "<ユーザーが指定した元のプロンプト>"
+date: <YYYY-MM-DD HH:MM形式の現在日時>
+skill: dot-research/docs
+skill_hash: <git log -1 --format=%h -- skills/dot-research/docs.md の出力>
+---
+
 # <Library> ドキュメント分析
 
 ## 基本情報
