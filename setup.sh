@@ -14,7 +14,7 @@ echo "Setting up Claude Code skills and commands..."
 mkdir -p "$CLAUDE_DIR"
 
 # Backup existing directories if they're not symlinks
-for dir in commands skills subagents; do
+for dir in commands skills agents; do
     target="$CLAUDE_DIR/$dir"
     if [ -e "$target" ] && [ ! -L "$target" ]; then
         backup="$target.backup.$(date +%Y%m%d%H%M%S)"
@@ -26,10 +26,10 @@ done
 # Create symlinks
 ln -sfn "$SCRIPT_DIR/commands" "$CLAUDE_DIR/commands"
 ln -sfn "$SCRIPT_DIR/skills" "$CLAUDE_DIR/skills"
-ln -sfn "$SCRIPT_DIR/subagents" "$CLAUDE_DIR/subagents"
+ln -sfn "$SCRIPT_DIR/agents" "$CLAUDE_DIR/agents"
 
 echo ""
 echo "Done! Symlinks created:"
 echo "  $CLAUDE_DIR/commands -> $SCRIPT_DIR/commands"
 echo "  $CLAUDE_DIR/skills -> $SCRIPT_DIR/skills"
-echo "  $CLAUDE_DIR/subagents -> $SCRIPT_DIR/subagents"
+echo "  $CLAUDE_DIR/agents -> $SCRIPT_DIR/agents"
