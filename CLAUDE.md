@@ -6,6 +6,7 @@ Claude Code用のskills、commands、subagentsを管理するリポジトリ。
 
 - `commands/` - カスタムコマンド定義
 - `skills/` - スキル定義
+- `subagents/` - サブエージェント定義
 
 ## セットアップ
 
