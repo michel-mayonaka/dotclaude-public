@@ -2,6 +2,9 @@
 prompt: "notebook-lmについて概要調査して"
 date: 2026-01-18
 skill: research/explore
+skill_version: v1.1.0
+skill_hash: 9a194eb
+model: claude-opus-4-5-20251101
 tags:
   - ai-tools/notebooklm
   - knowledge/ai-assistant
