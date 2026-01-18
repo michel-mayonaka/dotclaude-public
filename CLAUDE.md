@@ -7,7 +7,7 @@ Claude Code用のcommands、skills、agentsを管理するリポジトリ。
 - `commands/` - カスタムコマンド定義
 - `skills/` - スキル定義
 - `agents/` - カスタムエージェント定義
-- `docs/` - ナレッジベース（詳細は [docs/claude-code-customization.md](docs/claude-code-customization.md)）
+- `research/` - 技術調査結果（詳細は [research/cheatsheet/claude-code-customization.md](research/cheatsheet/claude-code-customization.md)）
 
 ## セットアップ
 

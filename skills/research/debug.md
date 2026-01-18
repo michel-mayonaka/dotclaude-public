@@ -149,7 +149,7 @@ hearing:                        # ヒアリング内容（なければ空配列 
 #### 5.1 ディレクトリ確認
 
 ```bash
-mkdir -p research
+mkdir -p research/debug
 ```
 
 #### 5.2 既存ファイル確認
@@ -159,8 +159,8 @@ mkdir -p research
 #### 5.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/<issue>-debug.md`
-- ファイル名: kebab-case、問題を端的に表す名前（例: `npm-install-error-debug.md`, `cors-issue-debug.md`）
+- パス: `research/debug/<issue>.md`
+- ファイル名: kebab-case、問題を端的に表す名前（例: `npm-install-error.md`, `cors-issue.md`）
 
 ### Step 6: 完了報告
 
@@ -168,7 +168,7 @@ mkdir -p research
 ## デバッグ調査完了
 
 - **問題**: <issue>
-- **保存先**: research/<issue>-debug.md
+- **保存先**: research/debug/<issue>.md
 - **解決策候補**: <件数> 件
 
 推奨する解決策:
@@ -187,4 +187,4 @@ mkdir -p research
 - [ ] 複数の解決策候補を提示した
 - [ ] 試すべき順序を明記した
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/<issue>-debug.md` に保存した
+- [ ] `research/debug/<issue>.md` に保存した

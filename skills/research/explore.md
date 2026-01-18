@@ -93,7 +93,7 @@ hearing:                        # ヒアリング内容（なければ空配列 
 #### 4.1 ディレクトリ確認
 
 ```bash
-mkdir -p research
+mkdir -p research/explore
 ```
 
 #### 4.2 既存ファイル確認
@@ -107,7 +107,7 @@ mkdir -p research
 #### 4.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/<topic>.md`
+- パス: `research/explore/<topic>.md`
 - ファイル名: kebab-case（例: `react-hooks.md`, `typescript-generics.md`）
 
 ### Step 5: 完了報告
@@ -116,7 +116,7 @@ mkdir -p research
 ## 調査完了
 
 - **トピック**: <topic>
-- **保存先**: research/<topic>.md
+- **保存先**: research/explore/<topic>.md
 - **参照元**: <件数> 件
 
 主なポイント:
@@ -131,4 +131,4 @@ mkdir -p research
 - [ ] Web検索で情報を収集した
 - [ ] 概要、特徴、ユースケースをまとめた
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/<topic>.md` に保存した
+- [ ] `research/explore/<topic>.md` に保存した

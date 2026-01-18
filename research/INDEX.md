@@ -1,8 +1,8 @@
 # Research Index
 
-_Generated: 2026-01-18 20:55_
+_Generated: 2026-01-18 21:15_
 
-**Total: 19 files**
+**Total: 20 files**
 
 ---
 
@@ -10,66 +10,75 @@ _Generated: 2026-01-18 20:55_
 
 ### agents
 
-- [Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート](claude-code/claude-skills-commands-subagents-deep-dive.md)
+- [Claude Code カスタマイズガイド](cheatsheet/claude-code-customization.md)
+  - Date: 2026-01-18
+
+- [Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート](deep-dive/claude-skills-commands-subagents.md)
   - Date: 2026-01-15
   - Prompt: claude skills, /command, subagentsの使い分けについての調査
 
 ### chrome
 
-- [Claude in Chrome 概要調査](claude-code/claude-in-chrome.md)
+- [Claude in Chrome 概要調査](explore/claude-in-chrome.md)
   - Date: 2026-01-17
 
 ### commands
 
-- [Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート](claude-code/claude-skills-commands-subagents-deep-dive.md)
+- [Claude Code カスタマイズガイド](cheatsheet/claude-code-customization.md)
+  - Date: 2026-01-18
+
+- [Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート](deep-dive/claude-skills-commands-subagents.md)
   - Date: 2026-01-15
   - Prompt: claude skills, /command, subagentsの使い分けについての調査
 
 ### cowork
 
-- [Claude Cowork 概要調査](claude-code/claude-cowork.md)
+- [Claude Cowork 概要調査](explore/claude-cowork.md)
   - Date: 2026-01-17
 
 ### desktop
 
-- [Claude Desktop 概要調査](claude-code/claude-desktop.md)
+- [Claude Desktop 概要調査](explore/claude-desktop.md)
   - Date: 2026-01-17
 
 ### memory
 
-- [Claude CodeでChatGPTライクなユーザーメモリを実現する方法 詳細調査レポート](claude-code/claude-code-user-memory-deep-dive.md)
+- [Claude CodeでChatGPTライクなユーザーメモリを実現する方法 詳細調査レポート](deep-dive/claude-code-user-memory.md)
   - Date: 2026-01-18
   - Prompt: claudecodeでchatgptのようなユーザーメモリ込みのやり取りをするにはどういうアプローチ...
 
-- [Claude-Mem 詳細調査レポート](claude-code/claude-mem-deep-dive.md)
+- [Claude-Mem 詳細調査レポート](deep-dive/claude-mem.md)
   - Date: 2026-01-15
   - Prompt: claude-memについての調査をお願い
 
 ### mobile
 
-- [iOS SSH アプリ for Claude Code 詳細調査レポート](infra/ios-ssh-apps-for-claude-code-deep-dive.md)
+- [iOS SSH アプリ for Claude Code 詳細調査レポート](deep-dive/ios-ssh-apps-for-claude-code.md)
   - Date: 2026-01-17
   - Prompt: スマホからmacにsshしてclaudecode使うならどのアプリが候補になる？termiusは日本...
 
 ### model
 
-- [Claude Code モデル別Skills プロンプト最適化 詳細調査レポート](claude-code/claude-code-model-specific-skills-deep-dive.md)
+- [Claude Code モデル別Skills プロンプト最適化 詳細調査レポート](deep-dive/claude-code-model-specific-skills.md)
   - Date: 2026-01-15
   - Prompt: claudecodeは使用するモデルに応じてskillsのプロンプトを調整した方がパフォーマンスは出...
 
 ### skills
 
-- [Claude Code モデル別Skills プロンプト最適化 詳細調査レポート](claude-code/claude-code-model-specific-skills-deep-dive.md)
+- [Claude Code カスタマイズガイド](cheatsheet/claude-code-customization.md)
+  - Date: 2026-01-18
+
+- [Claude Code モデル別Skills プロンプト最適化 詳細調査レポート](deep-dive/claude-code-model-specific-skills.md)
   - Date: 2026-01-15
   - Prompt: claudecodeは使用するモデルに応じてskillsのプロンプトを調整した方がパフォーマンスは出...
 
-- [Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート](claude-code/claude-skills-commands-subagents-deep-dive.md)
+- [Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート](deep-dive/claude-skills-commands-subagents.md)
   - Date: 2026-01-15
   - Prompt: claude skills, /command, subagentsの使い分けについての調査
 
 ### think
 
-- [Claude Code Think機能 詳細調査](claude-code/claude-code-think-deep-dive.md)
+- [Claude Code Think機能 詳細調査](deep-dive/claude-code-think.md)
   - Date: 2026-01-17
 
 ---
@@ -78,48 +87,48 @@ _Generated: 2026-01-18 20:55_
 
 ### agent
 
-- [問い合わせ対応AIエージェント＆ナレッジ蓄積 詳細調査レポート](ai-tools/helpdesk-ai-agent-knowledge-management-deep-dive.md)
+- [問い合わせ対応AIエージェント＆ナレッジ蓄積 詳細調査レポート](deep-dive/helpdesk-ai-agent-knowledge-management.md)
   - Date: 2026-01-15
   - Prompt: 問い合わせ対応エージェントの開発事例とナレッジ蓄積の仕組みについて調査
 
 ### chatgpt
 
-- [ChatGPTライクなユーザーメモリ付きチャットアプリの自作事例 詳細調査レポート](ai-tools/chatgpt-like-memory-chatbot-deep-dive.md)
+- [ChatGPTライクなユーザーメモリ付きチャットアプリの自作事例 詳細調査レポート](deep-dive/chatgpt-like-memory-chatbot.md)
   - Date: 2026-01-15
   - Prompt: chatgptのようなユーザーメモリをもったチャットアプリを自作した事例はあるか？
 
 ### cursor
 
-- [Cursor Composer モデル 詳細調査](ai-tools/cursor-composer-deep-dive.md)
+- [Cursor Composer モデル 詳細調査](deep-dive/cursor-composer.md)
   - Date: 2026-01-17
 
 ### mcp
 
-- [Claude-Mem 詳細調査レポート](claude-code/claude-mem-deep-dive.md)
+- [Claude-Mem 詳細調査レポート](deep-dive/claude-mem.md)
   - Date: 2026-01-15
   - Prompt: claude-memについての調査をお願い
 
 ### memory
 
-- [ChatGPTライクなユーザーメモリ付きチャットアプリの自作事例 詳細調査レポート](ai-tools/chatgpt-like-memory-chatbot-deep-dive.md)
+- [ChatGPTライクなユーザーメモリ付きチャットアプリの自作事例 詳細調査レポート](deep-dive/chatgpt-like-memory-chatbot.md)
   - Date: 2026-01-15
   - Prompt: chatgptのようなユーザーメモリをもったチャットアプリを自作した事例はあるか？
 
 ### notebooklm
 
-- [NotebookLM × Git リポジトリ同期 詳細調査レポート](ai-tools/notebooklm-git-sync-deep-dive.md)
+- [NotebookLM × Git リポジトリ同期 詳細調査レポート](deep-dive/notebooklm-git-sync.md)
   - Date: 2026-01-18
   - Prompt: notebook-lmにgitリポジトリのベースブランチ更新をhookに内容同期をさせることができる...
 
 ### rag
 
-- [Knowledge Graph 詳細調査レポート](knowledge/knowledge-graph-deep-dive.md)
+- [Knowledge Graph 詳細調査レポート](deep-dive/knowledge-graph.md)
   - Date: 2026-01-18
   - Prompt: knowledge-graphの概要と活用事例について調査お願い
 
 ### roo-code
 
-- [Roo Code Agent Skills 調査レポート](ai-tools/roo-code-agent-skills.md)
+- [Roo Code Agent Skills 調査レポート](explore/roo-code-agent-skills.md)
   - Date: 2026-01-15
 
 ---
@@ -128,29 +137,29 @@ _Generated: 2026-01-18 20:55_
 
 ### datadog
 
-- [Datadog 詳細調査レポート](infra/datadog-deep-dive.md)
+- [Datadog 詳細調査レポート](deep-dive/datadog.md)
   - Date: 2025-01-15
 
 ### monitoring
 
-- [Datadog 詳細調査レポート](infra/datadog-deep-dive.md)
+- [Datadog 詳細調査レポート](deep-dive/datadog.md)
   - Date: 2025-01-15
 
 ### ssh
 
-- [iOS SSH アプリ for Claude Code 詳細調査レポート](infra/ios-ssh-apps-for-claude-code-deep-dive.md)
+- [iOS SSH アプリ for Claude Code 詳細調査レポート](deep-dive/ios-ssh-apps-for-claude-code.md)
   - Date: 2026-01-17
   - Prompt: スマホからmacにsshしてclaudecode使うならどのアプリが候補になる？termiusは日本...
 
 ### tailscale
 
-- [Tailscale 詳細調査レポート](infra/tailscale-deep-dive.md)
+- [Tailscale 詳細調査レポート](deep-dive/tailscale.md)
   - Date: 2026-01-17
   - Prompt: Tailscaleについて調査して
 
 ### vpn
 
-- [Tailscale 詳細調査レポート](infra/tailscale-deep-dive.md)
+- [Tailscale 詳細調査レポート](deep-dive/tailscale.md)
   - Date: 2026-01-17
   - Prompt: Tailscaleについて調査して
 
@@ -160,25 +169,25 @@ _Generated: 2026-01-18 20:55_
 
 ### documentation
 
-- [GitBook 詳細調査レポート](knowledge/gitbook-deep-dive.md)
+- [GitBook 詳細調査レポート](deep-dive/gitbook.md)
   - Date: 2026-01-18
   - Prompt: deep-dive gitbookについて調査して
 
 ### gitbook
 
-- [GitBook 詳細調査レポート](knowledge/gitbook-deep-dive.md)
+- [GitBook 詳細調査レポート](deep-dive/gitbook.md)
   - Date: 2026-01-18
   - Prompt: deep-dive gitbookについて調査して
 
 ### graph
 
-- [Knowledge Graph 詳細調査レポート](knowledge/knowledge-graph-deep-dive.md)
+- [Knowledge Graph 詳細調査レポート](deep-dive/knowledge-graph.md)
   - Date: 2026-01-18
   - Prompt: knowledge-graphの概要と活用事例について調査お願い
 
 ### management
 
-- [問い合わせ対応AIエージェント＆ナレッジ蓄積 詳細調査レポート](ai-tools/helpdesk-ai-agent-knowledge-management-deep-dive.md)
+- [問い合わせ対応AIエージェント＆ナレッジ蓄積 詳細調査レポート](deep-dive/helpdesk-ai-agent-knowledge-management.md)
   - Date: 2026-01-15
   - Prompt: 問い合わせ対応エージェントの開発事例とナレッジ蓄積の仕組みについて調査
 
@@ -188,7 +197,7 @@ _Generated: 2026-01-18 20:55_
 
 ### git
 
-- [NotebookLM × Git リポジトリ同期 詳細調査レポート](ai-tools/notebooklm-git-sync-deep-dive.md)
+- [NotebookLM × Git リポジトリ同期 詳細調査レポート](deep-dive/notebooklm-git-sync.md)
   - Date: 2026-01-18
   - Prompt: notebook-lmにgitリポジトリのベースブランチ更新をhookに内容同期をさせることができる...
 
@@ -198,7 +207,7 @@ _Generated: 2026-01-18 20:55_
 
 ### anime
 
-- [NARUTO 最強キャラクター 詳細調査レポート](misc/naruto-strongest-character-deep-dive.md)
+- [NARUTO 最強キャラクター 詳細調査レポート](deep-dive/naruto-strongest-character.md)
   - Date: 2026-01-15
   - Prompt: NARUTOというアニメ・漫画作品において、コミュニティで一番強いとされているキャラを調査して
 
@@ -214,15 +223,15 @@ _Generated: 2026-01-18 20:55_
 - `ai-tools/notebooklm` (1)
 - `ai-tools/rag` (1)
 - `ai-tools/roo-code` (1)
-- `claude-code/agents` (1)
+- `claude-code/agents` (2)
 - `claude-code/chrome` (1)
-- `claude-code/commands` (1)
+- `claude-code/commands` (2)
 - `claude-code/cowork` (1)
 - `claude-code/desktop` (1)
 - `claude-code/memory` (2)
 - `claude-code/mobile` (1)
 - `claude-code/model` (1)
-- `claude-code/skills` (2)
+- `claude-code/skills` (3)
 - `claude-code/think` (1)
 - `dev-workflow/git` (1)
 - `infra/datadog` (1)

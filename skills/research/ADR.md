@@ -1,0 +1,8 @@
+# research スキル ADR 一覧
+
+| ADR | タイトル | ステータス |
+|-----|----------|------------|
+| [001](adr/001-subcommand-directory-structure.md) | サブコマンドベースのディレクトリ構造 | 承認済み |
+| [002](adr/002-tag-based-classification.md) | タグベースのファイル分類 | 承認済み |
+| [003](adr/003-index-auto-generation.md) | INDEX.md の自動生成 | 承認済み |
+| [004](adr/004-hearing-record.md) | ヒアリング内容の記録 | 承認済み |

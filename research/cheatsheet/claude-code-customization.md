@@ -1,6 +1,26 @@
+---
+prompt: ""
+date: 2026-01-18 21:10
+skill: research/cheatsheet
+skill_hash: ""
+tags:
+  - claude-code/commands
+  - claude-code/skills
+  - claude-code/agents
+hearing: []
+---
+
 # Claude Code カスタマイズガイド
 
 Claude Codeのcommands、skills、agentsの仕様と使い分けをまとめたナレッジベース。
+
+## クイックリファレンス
+
+| 項目 | 内容 |
+|------|------|
+| 公式ドキュメント | [Commands](https://docs.anthropic.com/en/docs/claude-code/slash-commands) / [Skills](https://docs.anthropic.com/en/docs/claude-code/skills) / [Agents](https://docs.anthropic.com/en/docs/claude-code/sub-agents) |
+
+---
 
 ## 概要
 
@@ -87,7 +107,7 @@ hooks:                        # オプション
 詳細は [reference.md](reference.md) を参照。
 ```
 
-### 主要オプション解説
+### 主要オプション
 
 | オプション | 説明 |
 |-----------|------|
@@ -178,21 +198,6 @@ skills: skill1, skill2
 
 ---
 
-## 実践的な推奨構成
-
-```
-~/.claude/
-├── commands/           # シンプルなテンプレート（必要なら）
-├── skills/             # メインで使用
-│   └── dot-xxx/
-│       └── SKILL.md
-└── agents/             # 高度な権限制御が必要な場合のみ
-```
-
-**基本方針**: Skillsに統一し、Commandsは必要に応じて。Agentsは高度なユースケースのみ。
-
----
-
 ## Skills vs Agents 比較表
 
 | 機能 | Skills | Skills (fork) | Agents |
@@ -208,7 +213,30 @@ skills: skill1, skill2
 
 ---
 
-## 参考リンク
+## 実践的な推奨構成
+
+```
+~/.claude/
+├── commands/           # シンプルなテンプレート（必要なら）
+├── skills/             # メインで使用
+│   └── dot-xxx/
+│       └── SKILL.md
+└── agents/             # 高度な権限制御が必要な場合のみ
+```
+
+**基本方針**: Skillsに統一し、Commandsは必要に応じて。Agentsは高度なユースケースのみ。
+
+---
+
+## Tips / 注意点
+
+- Commands: 単一ファイルで手軽だが、自動実行されない
+- Skills: 基本はこれを使う。`context: fork`で独立コンテキストも可能
+- Agents: permissionModeやdisallowedToolsが必要な場合のみ
+
+---
+
+## Sources
 
 - [Slash Commands](https://docs.anthropic.com/en/docs/claude-code/slash-commands)
 - [Skills](https://docs.anthropic.com/en/docs/claude-code/skills)

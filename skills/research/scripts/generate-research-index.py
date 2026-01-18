@@ -3,7 +3,9 @@
 research/ ディレクトリの INDEX.md を生成するスクリプト
 
 Usage:
-    python scripts/generate-research-index.py
+    python ~/.claude/skills/research/scripts/generate-research-index.py [research_dir]
+
+    research_dir: research ディレクトリのパス（省略時はカレントディレクトリの research/）
 
 各 .md ファイルの front-matter から tags を読み取り、
 タグ別にファイルをグルーピングした INDEX.md を生成する。
@@ -103,13 +105,14 @@ def generate_index(research_dir: Path) -> str:
     ]
 
     # カテゴリ順序
-    category_order = ['claude-code', 'ai-tools', 'infra', 'knowledge', 'dev-workflow', 'misc', 'other']
+    category_order = ['claude-code', 'ai-tools', 'infra', 'knowledge', 'dev-workflow', 'reference', 'misc', 'other']
     category_names = {
         'claude-code': 'Claude Code',
         'ai-tools': 'AI Tools',
         'infra': 'Infrastructure',
         'knowledge': 'Knowledge & Documentation',
         'dev-workflow': 'Development Workflow',
+        'reference': 'Reference',
         'misc': 'Miscellaneous',
         'other': 'Other',
     }
@@ -159,10 +162,13 @@ def generate_index(research_dir: Path) -> str:
 
 
 def main():
+    import sys
+
     # research ディレクトリのパスを決定
-    script_dir = Path(__file__).parent
-    repo_root = script_dir.parent
-    research_dir = repo_root / 'research'
+    if len(sys.argv) > 1:
+        research_dir = Path(sys.argv[1])
+    else:
+        research_dir = Path.cwd() / 'research'
 
     if not research_dir.exists():
         print(f"Error: {research_dir} does not exist")

@@ -137,7 +137,7 @@ hearing:                        # ヒアリング内容（なければ空配列 
 #### 4.1 ディレクトリ確認
 
 ```bash
-mkdir -p research
+mkdir -p research/docs
 ```
 
 #### 4.2 既存ファイル確認
@@ -147,8 +147,8 @@ mkdir -p research
 #### 4.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/<library>-docs.md`
-- ファイル名: kebab-case（例: `react-docs.md`, `prisma-docs.md`）
+- パス: `research/docs/<library>.md`
+- ファイル名: kebab-case（例: `react.md`, `prisma.md`）
 
 ### Step 5: 完了報告
 
@@ -156,7 +156,7 @@ mkdir -p research
 ## ドキュメント分析完了
 
 - **ライブラリ**: <library>
-- **保存先**: research/<library>-docs.md
+- **保存先**: research/docs/<library>.md
 - **参照元**: <件数> 件
 
 主なポイント:
@@ -174,4 +174,4 @@ mkdir -p research
 - [ ] 主要APIを整理した
 - [ ] 基本的な使い方を含めた
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/<library>-docs.md` に保存した
+- [ ] `research/docs/<library>.md` に保存した

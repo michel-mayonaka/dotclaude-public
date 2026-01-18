@@ -19,18 +19,32 @@ allowed-tools:
 
 ## 使い方
 
-| コマンド | 説明 |
-|----------|------|
-| `/dot-research explore <topic>` | トピックの概要調査 |
-| `/dot-research deep-dive <topic>` | トピックの詳細調査（深掘り） |
-| `/dot-research compare <A> vs <B>` | 技術比較 |
-| `/dot-research docs <url/library>` | ドキュメント分析 |
-| `/dot-research debug <issue>` | トラブルシュート支援 |
+| コマンド | 説明 | 出力先 |
+|----------|------|--------|
+| `/research explore <topic>` | トピックの概要調査 | `research/explore/` |
+| `/research deep-dive <topic>` | トピックの詳細調査（深掘り） | `research/deep-dive/` |
+| `/research compare <A> vs <B>` | 技術比較 | `research/compare/` |
+| `/research docs <url/library>` | ドキュメント分析 | `research/docs/` |
+| `/research debug <issue>` | トラブルシュート支援 | `research/debug/` |
+| `/research cheatsheet <topic>` | チートシート/リファレンス作成 | `research/cheatsheet/` |
+
+## ディレクトリ構造
+
+```
+research/
+├── INDEX.md           # タグ別インデックス（自動生成）
+├── explore/           # 概要調査
+├── deep-dive/         # 詳細調査
+├── compare/           # 技術比較
+├── docs/              # ドキュメント分析
+├── debug/             # デバッグ調査
+└── cheatsheet/        # チートシート/リファレンス
+```
 
 ## ワークフロー
 
 ```
-調査依頼 → サブコマンド実行 → Web検索/分析 → research/<name>.md に保存 → 完了報告
+調査依頼 → サブコマンド実行 → Web検索/分析 → research/<subcommand>/<topic>.md に保存 → 完了報告
 ```
 
 ## サブコマンド詳細
@@ -40,11 +54,12 @@ allowed-tools:
 - [compare.md](./compare.md) - 技術比較の詳細手順
 - [docs.md](./docs.md) - ドキュメント分析の詳細手順
 - [debug.md](./debug.md) - トラブルシュート支援の詳細手順
+- [cheatsheet.md](./cheatsheet.md) - チートシート/リファレンス作成の詳細手順
 
 ## ルール
 
-- **出力先**: `research/<カテゴリ>/` ディレクトリ（カテゴリはタグの最初の要素で決定）
-- **ファイル名**: kebab-case（例: `react-hooks.md`, `vite-vs-webpack.md`）
+- **出力先**: `research/<サブコマンド>/` ディレクトリ
+- **ファイル名**: kebab-case（例: `tailscale.md`, `react-vs-vue.md`）
 - **既存ファイル**: 上書き前に確認する
 - **Sources**: 参照元URLを必ず含める
 - **タグ**: front-matter に `tags` を必須で含める（詳細は下記）
@@ -71,10 +86,11 @@ tags:
 | `infra` | インフラ・ネットワーク | infra/tailscale, infra/docker |
 | `dev-workflow` | 開発ワークフロー | dev-workflow/git, dev-workflow/ci-cd |
 | `knowledge` | ナレッジ・ドキュメント管理 | knowledge/gitbook, knowledge/notion |
+| `reference` | リファレンス・仕様 | reference/api, reference/config |
 | `misc` | その他 | misc/anime, misc/general |
 
-### 配置ルール
+### INDEX.md
 
-- **最初のタグのカテゴリ**でディレクトリを決定
-- 例: `tags: [ai-tools/notebooklm, dev-workflow/git]` → `research/ai-tools/` に配置
-- INDEX.md では全てのタグからファイルを参照可能
+- 全ファイルをタグ別にグルーピング
+- `scripts/generate-research-index.py` で自動生成
+- 同じファイルが複数タグセクションに表示される

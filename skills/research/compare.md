@@ -120,7 +120,7 @@ hearing:                        # ヒアリング内容（なければ空配列 
 #### 5.1 ディレクトリ確認
 
 ```bash
-mkdir -p research
+mkdir -p research/compare
 ```
 
 #### 5.2 既存ファイル確認
@@ -130,7 +130,7 @@ mkdir -p research
 #### 5.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/<a>-vs-<b>.md`
+- パス: `research/compare/<a>-vs-<b>.md`
 - ファイル名: kebab-case、アルファベット順（例: `react-vs-vue.md`, `npm-vs-pnpm-vs-yarn.md`）
 
 ### Step 6: 完了報告
@@ -139,7 +139,7 @@ mkdir -p research
 ## 比較完了
 
 - **比較対象**: <A> vs <B>
-- **保存先**: research/<a>-vs-<b>.md
+- **保存先**: research/compare/<a>-vs-<b>.md
 - **参照元**: <件数> 件
 
 結論:
@@ -154,4 +154,4 @@ mkdir -p research
 - [ ] 比較表を作成した
 - [ ] ユースケース別の推奨を含めた
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/<a>-vs-<b>.md` に保存した
+- [ ] `research/compare/<a>-vs-<b>.md` に保存した
