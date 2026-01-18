@@ -53,8 +53,9 @@
 ---
 prompt: "<ユーザーが指定した元のプロンプト>"
 date: <YYYY-MM-DD HH:MM形式の現在日時>
-skill: dot-research/compare
-skill_hash: <git log -1 --format=%h -- skills/dot-research/compare.md の出力>
+skill: research/compare
+skill_version: <SKILL.md の version フィールドの値>
+skill_hash: <git log -1 --format=%h -- .claude/skills/research/compare.md の出力>
 tags:                           # 必須: カテゴリ/トピック形式
   - <category>/<topic-a>        # 例: ai-tools/react
   - <category>/<topic-b>        # 例: ai-tools/vue

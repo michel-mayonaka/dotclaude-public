@@ -63,8 +63,9 @@
 ---
 prompt: "<ユーザーが指定した元のプロンプト>"
 date: <YYYY-MM-DD HH:MM形式の現在日時>
-skill: dot-research/debug
-skill_hash: <git log -1 --format=%h -- skills/dot-research/debug.md の出力>
+skill: research/debug
+skill_version: <SKILL.md の version フィールドの値>
+skill_hash: <git log -1 --format=%h -- .claude/skills/research/debug.md の出力>
 tags:                           # 必須: カテゴリ/トピック形式
   - <category>/<topic>          # 例: infra/docker
 hearing:                        # ヒアリング内容（なければ空配列 []）

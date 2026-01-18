@@ -8,3 +8,4 @@
 | [004](adr/004-hearing-record.md) | ヒアリング内容の記録 | 承認済み |
 | [005](adr/005-directory-based-report-management.md) | ディレクトリベースのレポート管理 | 承認済み |
 | [006](adr/006-skill-update-subcommand.md) | skill-update サブコマンドの追加 | 承認済み |
+| [007](adr/007-skill-versioning.md) | スキルバージョン管理の導入 | 承認済み |
