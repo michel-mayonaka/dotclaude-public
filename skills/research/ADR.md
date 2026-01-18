@@ -7,3 +7,4 @@
 | [003](adr/003-index-auto-generation.md) | INDEX.md の自動生成 | 承認済み |
 | [004](adr/004-hearing-record.md) | ヒアリング内容の記録 | 承認済み |
 | [005](adr/005-directory-based-report-management.md) | ディレクトリベースのレポート管理 | 承認済み |
+| [006](adr/006-skill-update-subcommand.md) | skill-update サブコマンドの追加 | 承認済み |

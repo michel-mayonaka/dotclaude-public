@@ -9,6 +9,8 @@ allowed-tools:
   - Write
   - Glob
   - Grep
+  - Bash
+  - Edit
   - AskUserQuestion
   - TodoWrite
 ---
@@ -27,6 +29,7 @@ allowed-tools:
 | `/research docs <url/library>` | ドキュメント分析 | `research/docs/` |
 | `/research debug <issue>` | トラブルシュート支援 | `research/debug/` |
 | `/research cheatsheet <topic>` | チートシート/リファレンス作成 | `research/cheatsheet/` |
+| `/research skill-update` | このスキル自体の改善（ADR作成→実装） | `adr/` |
 
 ## ディレクトリ構造
 
@@ -55,12 +58,16 @@ research/
 
 ## サブコマンド詳細
 
+### 調査系
 - [explore.md](./explore.md) - トピック概要調査の詳細手順
 - [deep-dive.md](./deep-dive.md) - トピック詳細調査の詳細手順
 - [compare.md](./compare.md) - 技術比較の詳細手順
 - [docs.md](./docs.md) - ドキュメント分析の詳細手順
 - [debug.md](./debug.md) - トラブルシュート支援の詳細手順
 - [cheatsheet.md](./cheatsheet.md) - チートシート/リファレンス作成の詳細手順
+
+### メタ系
+- [skill-update.md](./skill-update.md) - このスキル自体の改善・更新
 
 ## ルール
 
