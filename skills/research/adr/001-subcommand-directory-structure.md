@@ -14,13 +14,18 @@ research/ ディレクトリ内のファイル整理方法を決定する必要�
 
 ```
 research/
-├── explore/      # 概要調査
-├── deep-dive/    # 詳細調査
-├── compare/      # 技術比較
-├── docs/         # ドキュメント分析
-├── debug/        # デバッグ調査
-└── cheatsheet/   # チートシート
+├── explore/           # 概要調査
+│   └── <topic>/
+│       ├── REPORT.md
+│       └── DISCUSSION.md
+├── deep-dive/         # 詳細調査
+├── compare/           # 技術比較
+├── docs/              # ドキュメント分析
+├── debug/             # デバッグ調査
+└── cheatsheet/        # チートシート
 ```
+
+※ 各トピックのファイル構造については [ADR-005](005-directory-based-report-management.md) を参照。
 
 ## 根拠
 

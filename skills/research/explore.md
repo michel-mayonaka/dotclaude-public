@@ -96,19 +96,20 @@ hearing:                        # ヒアリング内容（なければ空配列 
 mkdir -p research/explore
 ```
 
-#### 4.2 既存ファイル確認
+#### 4.2 既存ディレクトリ確認
 
-ファイルが既に存在する場合は **AskUserQuestion** で上書き確認：
+ディレクトリが既に存在する場合は **AskUserQuestion** で上書き確認：
 
 ```
-「research/<topic>.md が既に存在します。上書きしますか？」
+「research/explore/<topic>/ が既に存在します。上書きしますか？」
 ```
 
 #### 4.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/explore/<topic>.md`
-- ファイル名: kebab-case（例: `react-hooks.md`, `typescript-generics.md`）
+- パス: `research/explore/<topic>/REPORT.md`
+- ディレクトリ名: kebab-case（例: `react-hooks/`, `typescript-generics/`）
+- DISCUSSION.md は空ファイルで作成しておく
 
 ### Step 5: 完了報告
 
@@ -116,7 +117,7 @@ mkdir -p research/explore
 ## 調査完了
 
 - **トピック**: <topic>
-- **保存先**: research/explore/<topic>.md
+- **保存先**: research/explore/<topic>/REPORT.md
 - **参照元**: <件数> 件
 
 主なポイント:
@@ -131,4 +132,5 @@ mkdir -p research/explore
 - [ ] Web検索で情報を収集した
 - [ ] 概要、特徴、ユースケースをまとめた
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/explore/<topic>.md` に保存した
+- [ ] `research/explore/<topic>/REPORT.md` に保存した
+- [ ] `research/explore/<topic>/DISCUSSION.md` を作成した

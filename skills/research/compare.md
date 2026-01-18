@@ -123,15 +123,16 @@ hearing:                        # ヒアリング内容（なければ空配列 
 mkdir -p research/compare
 ```
 
-#### 5.2 既存ファイル確認
+#### 5.2 既存ディレクトリ確認
 
-ファイルが既に存在する場合は **AskUserQuestion** で上書き確認。
+ディレクトリが既に存在する場合は **AskUserQuestion** で上書き確認。
 
 #### 5.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/compare/<a>-vs-<b>.md`
-- ファイル名: kebab-case、アルファベット順（例: `react-vs-vue.md`, `npm-vs-pnpm-vs-yarn.md`）
+- パス: `research/compare/<a>-vs-<b>/REPORT.md`
+- ディレクトリ名: kebab-case、アルファベット順（例: `react-vs-vue/`, `npm-vs-pnpm-vs-yarn/`）
+- DISCUSSION.md は空ファイルで作成しておく
 
 ### Step 6: 完了報告
 
@@ -139,7 +140,7 @@ mkdir -p research/compare
 ## 比較完了
 
 - **比較対象**: <A> vs <B>
-- **保存先**: research/compare/<a>-vs-<b>.md
+- **保存先**: research/compare/<a>-vs-<b>/REPORT.md
 - **参照元**: <件数> 件
 
 結論:
@@ -154,4 +155,5 @@ mkdir -p research/compare
 - [ ] 比較表を作成した
 - [ ] ユースケース別の推奨を含めた
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/compare/<a>-vs-<b>.md` に保存した
+- [ ] `research/compare/<a>-vs-<b>/REPORT.md` に保存した
+- [ ] `research/compare/<a>-vs-<b>/DISCUSSION.md` を作成した

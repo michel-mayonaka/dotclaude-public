@@ -32,19 +32,25 @@ allowed-tools:
 
 ```
 research/
-├── INDEX.md           # タグ別インデックス（自動生成）
-├── explore/           # 概要調査
-├── deep-dive/         # 詳細調査
-├── compare/           # 技術比較
-├── docs/              # ドキュメント分析
-├── debug/             # デバッグ調査
-└── cheatsheet/        # チートシート/リファレンス
+├── INDEX.md              # タグ別インデックス（自動生成）
+├── explore/              # 概要調査
+│   └── <topic>/
+│       ├── REPORT.md     # レポート本体
+│       └── DISCUSSION.md # 議論・追加情報
+├── deep-dive/            # 詳細調査
+│   └── <topic>/
+│       ├── REPORT.md
+│       └── DISCUSSION.md
+├── compare/              # 技術比較
+├── docs/                 # ドキュメント分析
+├── debug/                # デバッグ調査
+└── cheatsheet/           # チートシート/リファレンス
 ```
 
 ## ワークフロー
 
 ```
-調査依頼 → サブコマンド実行 → Web検索/分析 → research/<subcommand>/<topic>.md に保存 → 完了報告
+調査依頼 → サブコマンド実行 → Web検索/分析 → research/<subcommand>/<topic>/REPORT.md に保存 → 完了報告
 ```
 
 ## サブコマンド詳細
@@ -58,9 +64,12 @@ research/
 
 ## ルール
 
-- **出力先**: `research/<サブコマンド>/` ディレクトリ
-- **ファイル名**: kebab-case（例: `tailscale.md`, `react-vs-vue.md`）
-- **既存ファイル**: 上書き前に確認する
+- **出力先**: `research/<サブコマンド>/<topic>/REPORT.md`
+- **ディレクトリ名**: kebab-case（例: `tailscale/`, `react-vs-vue/`）
+- **ファイル構成**:
+  - `REPORT.md`: レポート本体
+  - `DISCUSSION.md`: 議論・追加調査・フォローアップ
+- **既存ディレクトリ**: 上書き前に確認する
 - **Sources**: 参照元URLを必ず含める
 - **タグ**: front-matter に `tags` を必須で含める（詳細は下記）
 - **ヒアリング記録**: AskUserQuestion で質問した内容と回答は必ず front-matter の `hearing` に記録する

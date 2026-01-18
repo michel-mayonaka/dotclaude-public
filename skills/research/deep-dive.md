@@ -328,19 +328,20 @@ hearing:                        # ヒアリング内容（なければ空配列 
 mkdir -p research/deep-dive
 ```
 
-#### 5.2 既存ファイル確認
+#### 5.2 既存ディレクトリ確認
 
-ファイルが既に存在する場合は **AskUserQuestion** で上書き確認：
+ディレクトリが既に存在する場合は **AskUserQuestion** で上書き確認：
 
 ```
-「research/<topic>-deep-dive.md が既に存在します。上書きしますか？」
+「research/deep-dive/<topic>/ が既に存在します。上書きしますか？」
 ```
 
 #### 5.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/deep-dive/<topic>.md`
-- ファイル名: kebab-case（例: `tailscale.md`, `notebooklm-git-sync.md`）
+- パス: `research/deep-dive/<topic>/REPORT.md`
+- ディレクトリ名: kebab-case（例: `tailscale/`, `notebooklm-git-sync/`）
+- DISCUSSION.md は空ファイルで作成しておく
 
 ### Step 6: 完了報告
 
@@ -348,7 +349,7 @@ mkdir -p research/deep-dive
 ## 詳細調査完了
 
 - **トピック**: <topic>
-- **保存先**: research/deep-dive/<topic>.md
+- **保存先**: research/deep-dive/<topic>/REPORT.md
 - **参照元**: <件数> 件
 - **レポート構成**: <セクション数> セクション
 
@@ -368,4 +369,5 @@ mkdir -p research/deep-dive
 - [ ] ベストプラクティスとアンチパターンを含めた
 - [ ] 制限事項と注意点を含めた
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/deep-dive/<topic>.md` に保存した
+- [ ] `research/deep-dive/<topic>/REPORT.md` に保存した
+- [ ] `research/deep-dive/<topic>/DISCUSSION.md` を作成した

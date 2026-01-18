@@ -7,8 +7,12 @@ Usage:
 
     research_dir: research ディレクトリのパス（省略時はカレントディレクトリの research/）
 
-各 .md ファイルの front-matter から tags を読み取り、
+各 REPORT.md ファイルの front-matter から tags を読み取り、
 タグ別にファイルをグルーピングした INDEX.md を生成する。
+
+ディレクトリ構造:
+    research/<subcommand>/<topic>/REPORT.md
+    research/<subcommand>/<topic>/DISCUSSION.md
 """
 
 import os
@@ -59,9 +63,7 @@ def generate_index(research_dir: Path) -> str:
     files_by_tag = defaultdict(list)
     all_files = []
 
-    for md_file in research_dir.rglob('*.md'):
-        if md_file.name == 'INDEX.md':
-            continue
+    for md_file in research_dir.rglob('REPORT.md'):
 
         content = md_file.read_text(encoding='utf-8')
         fm = parse_frontmatter(content)

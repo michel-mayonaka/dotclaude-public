@@ -122,15 +122,16 @@ hearing:                        # ヒアリング内容（なければ空配列 
 mkdir -p research/cheatsheet
 ```
 
-#### 4.2 既存ファイル確認
+#### 4.2 既存ディレクトリ確認
 
-ファイルが既に存在する場合は **AskUserQuestion** で上書き確認。
+ディレクトリが既に存在する場合は **AskUserQuestion** で上書き確認。
 
 #### 4.3 保存
 
 **Write** ツールでファイルを保存：
-- パス: `research/cheatsheet/<topic>.md`
-- ファイル名: kebab-case（例: `docker.md`, `git-commands.md`）
+- パス: `research/cheatsheet/<topic>/REPORT.md`
+- ディレクトリ名: kebab-case（例: `docker/`, `git-commands/`）
+- DISCUSSION.md は空ファイルで作成しておく
 
 ### Step 5: 完了報告
 
@@ -138,7 +139,7 @@ mkdir -p research/cheatsheet
 ## チートシート作成完了
 
 - **トピック**: <topic>
-- **保存先**: research/cheatsheet/<topic>.md
+- **保存先**: research/cheatsheet/<topic>/REPORT.md
 - **参照元**: <件数> 件
 
 主な内容:
@@ -154,4 +155,5 @@ mkdir -p research/cheatsheet
 - [ ] 簡潔で見やすい形式にまとめた
 - [ ] 表・箇条書きを活用した
 - [ ] 参照元URL（Sources）を含めた
-- [ ] `research/cheatsheet/<topic>.md` に保存した
+- [ ] `research/cheatsheet/<topic>/REPORT.md` に保存した
+- [ ] `research/cheatsheet/<topic>/DISCUSSION.md` を作成した
