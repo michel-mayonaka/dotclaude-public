@@ -1,6 +1,18 @@
+---
+name: commit
+description: dotclaudeリポジトリ専用のコミットコマンド。整合性チェックを行い、コミット＋pushまでを実行する。
+user-invocable: true
+allowed-tools:
+  - Bash
+  - Read
+  - Glob
+  - Grep
+  - AskUserQuestion
+---
+
 # /commit
 
-dotclaudeリポジトリ専用のコミットコマンド（例外的に `dot-` prefixなし）。
+dotclaudeリポジトリ専用のコミットコマンド。
 整合性チェックを行い、コミット＋pushまでを実行する。
 
 ## 手順
@@ -28,7 +40,7 @@ git diff
 | agents | `dot-<name>.md` |
 
 **チェック方法:**
-- `commands/` 配下: `dot-` prefixがあるか（`commit.md` は例外）
+- `commands/` 配下: `dot-` prefixがあるか
 - `skills/` 配下: ディレクトリ名が `dot-` で始まり、`SKILL.md` が存在するか
 - `agents/` 配下: `dot-` prefixがあるか
 
