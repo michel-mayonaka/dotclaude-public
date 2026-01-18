@@ -3,6 +3,11 @@ prompt: "claude skills, /command, subagentsの使い分けについての調査"
 date: 2026-01-15 13:00
 skill: research/deep-dive
 skill_hash: N/A
+tags:
+  - claude-code/skills
+  - claude-code/commands
+  - claude-code/agents
+hearing: []
 ---
 
 # Claude Code Skills / Commands / Subagents 使い分け 詳細調査レポート

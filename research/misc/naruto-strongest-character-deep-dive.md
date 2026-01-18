@@ -3,6 +3,9 @@ prompt: "NARUTOというアニメ・漫画作品において、コミュニテ�
 date: 2026-01-15 15:30
 skill: dot-research/deep-dive
 skill_hash: 1ed3eaa
+tags:
+  - misc/anime
+hearing: []
 ---
 
 # NARUTO 最強キャラクター 詳細調査レポート

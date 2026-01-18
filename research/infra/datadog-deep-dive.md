@@ -1,3 +1,14 @@
+---
+prompt: ""
+date: 2025-01-15 00:00
+skill: unknown
+skill_hash: ""
+tags:
+  - infra/monitoring
+  - infra/datadog
+hearing: []
+---
+
 # Datadog 詳細調査レポート
 
 調査日: 2025-01-15

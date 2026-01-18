@@ -1,3 +1,13 @@
+---
+prompt: ""
+date: 2026-01-15 02:16
+skill: unknown
+skill_hash: ""
+tags:
+  - ai-tools/roo-code
+hearing: []
+---
+
 # Roo Code Agent Skills 調査レポート
 
 ## 概要

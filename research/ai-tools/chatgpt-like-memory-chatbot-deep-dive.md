@@ -3,6 +3,10 @@ prompt: "chatgptのようなユーザーメモリをもったチャットアプ�
 date: 2026-01-15 12:30
 skill: research/deep-dive
 skill_hash: N/A
+tags:
+  - ai-tools/chatgpt
+  - ai-tools/memory
+hearing: []
 ---
 
 # ChatGPTライクなユーザーメモリ付きチャットアプリの自作事例 詳細調査レポート

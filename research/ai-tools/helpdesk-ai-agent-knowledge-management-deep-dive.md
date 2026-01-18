@@ -3,6 +3,10 @@ prompt: "問い合わせ対応エージェントの開発事例とナレッジ�
 date: 2026-01-15 14:30
 skill: research/deep-dive
 skill_hash: d64dbe4
+tags:
+  - ai-tools/agent
+  - knowledge/management
+hearing: []
 ---
 
 # 問い合わせ対応AIエージェント＆ナレッジ蓄積 詳細調査レポート

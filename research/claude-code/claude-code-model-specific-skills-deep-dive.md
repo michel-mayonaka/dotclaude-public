@@ -3,6 +3,10 @@ prompt: "claudecodeは使用するモデルに応じてskillsのプロンプト�
 date: 2026-01-15 14:30
 skill: research/deep-dive
 skill_hash: d64dbe4
+tags:
+  - claude-code/skills
+  - claude-code/model
+hearing: []
 ---
 
 # Claude Code モデル別Skills プロンプト最適化 詳細調査レポート

@@ -1,3 +1,13 @@
+---
+prompt: ""
+date: 2026-01-17 14:42
+skill: unknown
+skill_hash: ""
+tags:
+  - claude-code/think
+hearing: []
+---
+
 # Claude Code Think機能 詳細調査
 
 ## 概要
