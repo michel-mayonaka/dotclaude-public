@@ -1,11 +1,16 @@
 ---
-prompt: ""
-date: 2026-01-17 14:42
-skill: unknown
+prompt: "claude in chromeについて概要調査"
+date: 2026-01-20
+model: claude-opus-4-5
+skill: research
 skill_hash: ""
 tags:
   - claude-code/chrome
-hearing: []
+  - ai-tools/claude
+  - dev-workflow/browser-automation
+hearing:
+  - question: "Claude in Chromeの調査で、特に知りたいことはありますか？"
+    answer: "全般的な概要 + 開発者向け機能"
 ---
 
 # Claude in Chrome 概要調査
@@ -172,6 +177,56 @@ name, email, and phone fields.
 | 新規タブ使用 | 各セッションで新タブを作成 |
 | コンソールフィルター | 全ログではなく特定パターンを検索指示 |
 
+## Chrome DevTools MCP Server（高度な開発者向け）
+
+より高度なブラウザ制御が必要な場合、Chrome DevTools MCP Server を利用可能。
+
+### 概要
+
+chrome-devtools-mcp は Chrome DevTools Protocol を使用して、AI エージェントがブラウザをフル制御・検査できる MCP サーバー。Gemini、Claude、Cursor、Copilot 等のコーディングエージェントで利用可能。
+
+### インストール
+
+```bash
+# Claude Code に追加
+claude mcp add chrome-devtools npx chrome-devtools-mcp@latest
+
+# 確認
+claude mcp list
+```
+
+### 接続方法
+
+| 方法 | 対象 | 説明 |
+|-----|------|------|
+| 自動接続 | Chrome 144+ | 手動テストとエージェント操作の状態共有に最適 |
+| 手動接続 | サンドボックス環境 | `--remote-debugging-port` でChrome起動 |
+
+### 提供ツール一覧
+
+| カテゴリ | ツール数 | 主な機能 |
+|---------|---------|---------|
+| Navigation | 7 | ページ遷移、タブ管理、履歴操作 |
+| Emulation | 3 | デバイス・ネットワーク条件のエミュレーション |
+| Performance | 3 | トレース記録、Core Web Vitals（INP, LCP, CLS）測定 |
+| Network | 2 | HTTPリクエスト/レスポンス監視・フィルタリング |
+| Debugging | 4 | スクリプト実行、コンソール取得、スクリーンショット、DOM スナップショット |
+
+### パフォーマンス測定ワークフロー
+
+```
+1. performance_start_trace    # トレース開始
+2. navigate_page              # 対象ページへ遷移
+3. wait_for                   # ロード完了待機
+4. performance_stop_trace     # トレース停止・分析
+```
+
+### セキュリティ注意
+
+- MCP クライアントにブラウザの全コンテンツが公開される
+- **開発・テスト用途のみ**に使用
+- リモートデバッグ有効状態で機密サイト（銀行、個人情報を含むメール等）にアクセスしない
+
 ## Sources
 
 - [Piloting Claude in Chrome | Claude](https://www.anthropic.com/news/claude-for-chrome)
@@ -181,3 +236,5 @@ name, email, and phone fields.
 - [Claude for Chrome: AI-Powered Browser Assistance | DataCamp](https://www.datacamp.com/tutorial/claude-for-chrome-ai-powered-browser-assistance-automation)
 - [Claude Chrome extension: browser agent capabilities | DataStudios](https://www.datastudios.org/post/claude-chrome-extension-browser-agent-capabilities-productivity-workflows-and-privacy-implication)
 - [Anthropic Launches Claude Chrome Plugin | Technobezz](https://www.technobezz.com/news/anthropic-launches-claude-chrome-plugin-for-paid-subscribers-2025-12-29-2lnd)
+- [Chrome DevTools MCP - GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+- [Chrome DevTools MCP | Awesome MCP Servers](https://mcpservers.org/servers/benjaminr/chrome-devtools-mcp)
